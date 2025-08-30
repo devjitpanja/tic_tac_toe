@@ -19,7 +19,7 @@ A classic 3x3 Tic Tac Toe game built with React Native. Single-device play where
 
 ## Game rules (quick)
 
-- Two players alternate turns.
+- 1 player with a computer, alternate turns.
 - A cell can be played only once per round.
 - Win condition: 3 same marks in a row (horizontal, vertical, diagonal).
 - Draw: board full and no winner.
@@ -94,11 +94,3 @@ react-native start --reset-cache
 
 - Fork and open a PR with focused changes.
 - Add tests for any changed game logic in `__tests__/`.
-
-## License
-
-Add a `LICENSE` file to the repo root to specify project licensing.
-
----
-
-This document focuses only on the game itself. If you want, I can also update the project `README.md` or create a short `README.md` replacement that links to this `GAME_DOC.md`.
