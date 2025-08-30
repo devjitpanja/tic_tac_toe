@@ -11,6 +11,14 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		F975D32D67094872A6C0E30C /* SueEllenFrancisco-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 87F6F7F873A14F399DEBE768 /* SueEllenFrancisco-Regular.ttf */; };
+		2B9D8A02589D4CDC8666EC1E /* close.png in Resources */ = {isa = PBXBuildFile; fileRef = 95C43F5CD36A4C8994242E62 /* close.png */; };
+		A08D46A474FC487A87E27CB2 /* pencil.png in Resources */ = {isa = PBXBuildFile; fileRef = C4B9750797AE4B1F84F90B62 /* pencil.png */; };
+		488F1751EFD44DC88FF2DA92 /* rec.png in Resources */ = {isa = PBXBuildFile; fileRef = EF08FC4E010B4B7FA2F6169D /* rec.png */; };
+		A04507C192444ECBBD5445EE /* JosefinSans.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C92CD4CF166648B89DBFEC5E /* JosefinSans.ttf */; };
+		ABC577155A6A4B338EEF5549 /* circle.png in Resources */ = {isa = PBXBuildFile; fileRef = E04D3D531DC74CFD9AFBCC43 /* circle.png */; };
+		5CACC76F466145D198886C7F /* cross.png in Resources */ = {isa = PBXBuildFile; fileRef = 26307501C1E848A9B9F26904 /* cross.png */; };
+		B829D5AB685A4F3A86BF53D3 /* JosefinSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D6B97565349A425B9C746D29 /* JosefinSans-Medium.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +32,14 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = tic_tac_toe/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = tic_tac_toe/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		87F6F7F873A14F399DEBE768 /* SueEllenFrancisco-Regular.ttf */ = {isa = PBXFileReference; name = "SueEllenFrancisco-Regular.ttf"; path = "../assets/fonts/SueEllenFrancisco-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		95C43F5CD36A4C8994242E62 /* close.png */ = {isa = PBXFileReference; name = "close.png"; path = "../assets/icons/close.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C4B9750797AE4B1F84F90B62 /* pencil.png */ = {isa = PBXFileReference; name = "pencil.png"; path = "../assets/icons/pencil.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EF08FC4E010B4B7FA2F6169D /* rec.png */ = {isa = PBXFileReference; name = "rec.png"; path = "../assets/icons/rec.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C92CD4CF166648B89DBFEC5E /* JosefinSans.ttf */ = {isa = PBXFileReference; name = "JosefinSans.ttf"; path = "../assets/fonts/JosefinSans.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E04D3D531DC74CFD9AFBCC43 /* circle.png */ = {isa = PBXFileReference; name = "circle.png"; path = "../assets/icons/circle.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		26307501C1E848A9B9F26904 /* cross.png */ = {isa = PBXFileReference; name = "cross.png"; path = "../assets/icons/cross.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D6B97565349A425B9C746D29 /* JosefinSans-Medium.ttf */ = {isa = PBXFileReference; name = "JosefinSans-Medium.ttf"; path = "../assets/fonts/JosefinSans-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +90,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				DE46D4ABAC7F40F1AAF7D665 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +113,22 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		DE46D4ABAC7F40F1AAF7D665 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				87F6F7F873A14F399DEBE768 /* SueEllenFrancisco-Regular.ttf */,
+				95C43F5CD36A4C8994242E62 /* close.png */,
+				C4B9750797AE4B1F84F90B62 /* pencil.png */,
+				EF08FC4E010B4B7FA2F6169D /* rec.png */,
+				C92CD4CF166648B89DBFEC5E /* JosefinSans.ttf */,
+				E04D3D531DC74CFD9AFBCC43 /* circle.png */,
+				26307501C1E848A9B9F26904 /* cross.png */,
+				D6B97565349A425B9C746D29 /* JosefinSans-Medium.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +192,14 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				F975D32D67094872A6C0E30C /* SueEllenFrancisco-Regular.ttf in Resources */,
+				2B9D8A02589D4CDC8666EC1E /* close.png in Resources */,
+				A08D46A474FC487A87E27CB2 /* pencil.png in Resources */,
+				488F1751EFD44DC88FF2DA92 /* rec.png in Resources */,
+				A04507C192444ECBBD5445EE /* JosefinSans.ttf in Resources */,
+				ABC577155A6A4B338EEF5549 /* circle.png in Resources */,
+				5CACC76F466145D198886C7F /* cross.png in Resources */,
+				B829D5AB685A4F3A86BF53D3 /* JosefinSans-Medium.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

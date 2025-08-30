@@ -1,0 +1,37 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/icons/circle.png",
+      "sha1": "aa66cd59106595b8f5b2ea55d9c1379e10f7def2"
+    },
+    {
+      "path": "assets/icons/close.png",
+      "sha1": "b8115953db9fee57c2efcd4bfebdfb7333e12f8f"
+    },
+    {
+      "path": "assets/icons/cross.png",
+      "sha1": "916049a6d6952c51d0ef4886677ee11a1148d7d0"
+    },
+    {
+      "path": "assets/icons/pencil.png",
+      "sha1": "e383378648d87d22a3d0ce264ceff39d6aa58729"
+    },
+    {
+      "path": "assets/icons/rec.png",
+      "sha1": "f7d1dec0035e283b128f90e77cf72ef7e1e5abaa"
+    },
+    {
+      "path": "assets/fonts/JosefinSans-Medium.ttf",
+      "sha1": "a8b8f3878775c64b332c11bc9a66759eeb0537a0"
+    },
+    {
+      "path": "assets/fonts/JosefinSans.ttf",
+      "sha1": "4ce244ebbc6705e9db3fe55211a0e6bde5411657"
+    },
+    {
+      "path": "assets/fonts/SueEllenFrancisco-Regular.ttf",
+      "sha1": "10f058f197e7b468a10f2374f67694f302107cda"
+    }
+  ]
+}

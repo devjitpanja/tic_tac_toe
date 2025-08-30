@@ -1,97 +1,104 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Tic Tac Toe — Game Documentation
 
-# Getting Started
+## Overview
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+A classic 3x3 Tic Tac Toe game built with React Native. Single-device play where two players alternate turns (X and O). The UI uses image assets in `assets/icons/` and custom fonts from `assets/fonts/`.
 
-## Step 1: Start Metro
+## Gameplay (How to play)
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+- Players take turns tapping an empty cell to place their mark (X or O).
+- The first player to align three of their marks vertically, horizontally, or diagonally wins.
+- If all nine cells are filled without a winning line, the game ends in a draw.
+- Use the in-app restart control to reset the board and start a new round.
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+## Controls
 
-```sh
-# Using npm
+- Mobile / touch: tap an empty cell.
+- Emulator / desktop: click an empty cell.
+- Restart: use the on-screen restart button (if available in the UI).
+
+## Game rules (quick)
+
+- Two players alternate turns.
+- A cell can be played only once per round.
+- Win condition: 3 same marks in a row (horizontal, vertical, diagonal).
+- Draw: board full and no winner.
+
+## Files & Assets (where to look)
+
+- `src/App.tsx` — game entry, board rendering, turn management and win/draw logic.
+- `src/components/Icons.tsx` — icon components that render X, O and other UI icons.
+- `assets/icons/` — image assets used by the game (e.g., `cross.png`, `circle.png`, `rec.png`).
+- `assets/fonts/` — custom fonts used by the UI.
+- `__tests__/App.test.tsx` — test(s) related to the app UI (if present).
+
+## Run (Windows)
+
+1. Install dependencies from the project root:
+
+```powershell
+npm install
+# or
+yarn
+```
+
+2. Start Metro bundler:
+
+```powershell
 npm start
-
-# OR using Yarn
+# or
 yarn start
 ```
 
-## Step 2: Build and run your app
+3. Run on Android (Windows):
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
+```powershell
+npx react-native run-android
+# or
 npm run android
-
-# OR using Yarn
+# or
 yarn android
 ```
 
-### iOS
+Notes: iOS builds require macOS and Xcode; on Windows use Android emulators or physical Android devices.
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+## Tests
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+Run unit tests with:
 
-```sh
-bundle install
+```powershell
+npm test
+# or
+yarn test
 ```
 
-Then, and every time you update your native dependencies, run:
+## Troubleshooting
 
-```sh
-bundle exec pod install
+- Icons or fonts not appearing: ensure assets are linked. React Native autolinking generally handles this; for iOS run `cd ios; pod install; cd ..` on macOS.
+- Android build errors: check `local.properties` points to a valid Android SDK path (this file should not be committed).
+- If the Metro cache causes stale builds, try:
+
+```powershell
+npm start -- --reset-cache
+# or
+react-native start --reset-cache
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+## Customization & Extensibility
 
-```sh
-# Using npm
-npm run ios
+- Change board size or rules: edit `src/App.tsx` where the board state and win detection are implemented.
+- Replace artwork: swap files in `assets/icons/` and update `src/components/Icons.tsx` as needed.
+- Add AI/opponent: implement a move-selection algorithm and optionally expose single-player mode in the UI.
 
-# OR using Yarn
-yarn ios
-```
+## Contributing
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+- Fork and open a PR with focused changes.
+- Add tests for any changed game logic in `__tests__/`.
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+## License
 
-## Step 3: Modify your app
+Add a `LICENSE` file to the repo root to specify project licensing.
 
-Now that you have successfully run the app, let's make changes!
+---
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+This document focuses only on the game itself. If you want, I can also update the project `README.md` or create a short `README.md` replacement that links to this `GAME_DOC.md`.
